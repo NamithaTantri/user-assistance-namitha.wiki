@@ -7,6 +7,8 @@ Based on the requirement of the user, a page file can be converted to pdf, word,
 
 1. Open the document. At the top of the screen choose File > Export to > pdf
 
+![Export to pdf](https://github.com/NamithaTantri/user-assistance-namitha/blob/main/pdf.png)
+
 
 2. A pop-up menu appears. Select the format-pdf, then choose the image quality in the pull-down option. Click Next.
 
