@@ -1,6 +1,6 @@
 Based on the requirement of the user, a page file can be converted to pdf, word, EPUB, plain text, RTF, or Pages ‘09. To convert a page document to another format you need to _export_ the file to the needed format.
 
-* Convert to pdf
+* [Convert to pdf](##How to convert pages to pdf format)
 * Convert to word
 
 ## How to convert pages to pdf format
