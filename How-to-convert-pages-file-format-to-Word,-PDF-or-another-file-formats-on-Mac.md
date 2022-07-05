@@ -23,5 +23,7 @@ Based on the requirement of the user, a page file can be converted to pdf, word,
 
 2. A pop-up menu appears. Select the format word then click Next.
 
+![Export to word](https://github.com/NamithaTantri/user-assistance-namitha/blob/main/word2.png)
+
 3. Name the file and choose a location to save the exported file and click Export. Note: Do not name the file with an extension such as .word as it is automatically appended to the name of the file.
 
